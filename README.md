@@ -8,34 +8,33 @@ Projeto desenvolvido para praticar os conceitos fundamentais do Git: branches, c
    - Merge realizado com sucesso sem conflitos
 
 4. Criação da branch `titulo-novo`
-   - Alteração do título na branch
-   - Alteração do mesmo título na branch `main`
+ - Alteração do título na branch
+- Alteração do mesmo título na branch `main`
 
 5. Merge das branches
-   - Ocorreu um conflito, que foi resolvido
+ - Ocorreu um conflito, que foi resolvido
   
-  6. Envio do projeto para o GitHub
-     ## Comandos utilizados
-     ``bash
-     git init
-     git add .
-     git commit -m "Estrutura inicial"
-     git checkout -b rodape
-     git add .
-     git commit -m "Adiciona rodapé"
-     git checkout main
-     git merge rodape
-     git checkout -b titulo-novo
-     git add .
-     git commit -m "Muda título na branch"
-     git checkout main
-     git add.
-     commit -m "Muda título na main"
-     git merge titulo-novo
+6. Envio do projeto para o GitHub
+   ## Comandos utilizados
+   ``bash
+   git init
+   git add .
+    git commit -m "Estrutura inicial"
+   git checkout -b rodape
+   git add .
+   git commit -m "Adiciona rodapé"
+   git checkout main
+   git merge rodape
+   git checkout -b titulo-novo
+   git add .
+   git commit -m "Muda título na branch"
+   git checkout main
+   git add.
+    commit -m "Muda título na main"
+   git merge titulo-novo
 
-     ##Autor
-    - Mateus Roberto da Silva
+    ## Autor
+   ### Mateus Roberto da Silva
 
-     ## Data de Publicação
-     - Dia 11/12/26
-     
+   ## Data de publicação: 11/12/26
+    
