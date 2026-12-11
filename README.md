@@ -33,6 +33,9 @@ Projeto desenvolvido para praticar os conceitos fundamentais do Git: branches, c
     commit -m "Muda título na main"
    git merge titulo-novo
 
+   ## Objetivo
+   Praticar o fluxo de trabalho com branches,entender como funciona o merge e aprender a resolver conflitos de código.
+
     ## Autor
    ### Mateus Roberto da Silva
 
